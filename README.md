@@ -1,7 +1,10 @@
 # Hi there, I'm Abhishek S Chiyyaram 👋
 
-I am a **Technical Operations Professional & Associate Technical Director** with **4.8 years of experience** bridging the gap between business requirements, complex workflow automation, and data analytics. I specialize in translating real-world operational challenges into scalable code solutions and clear, metric-driven dashboards.
-
+Business Analyst and Certified Scrum Master (CSM) with 4.8 years of experience across IT delivery, technical operations, and Python
+development, including global client delivery. Proven in requirements gathering, stakeholder management, feasibility and risk analysis,
+User Acceptance Testing (UAT) coordination, and Agile execution across 25+ cross-functional teams. Proficient in SQL, Python (EDA,
+visualization), Power BI, and Advanced Excel, with strong AI literacy (GenAI, LLMs, machine learning evaluation) and AI-assisted reporting
+(Power BI + Claude MCP) to drive process optimization and data-driven business decisions.
 ---
 
 ### 🚀 About Me
